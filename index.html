@@ -3,20 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Prove it yourself — Nullecho</title>
-<meta name="description" content="See your own browser fingerprint. Nullecho collects nothing, so instead of asking you to trust it, it lets you measure it. Everything on this page runs locally and is never sent anywhere.">
+<title>Nullecho — free privacy extension for Chrome and Safari that blocks trackers</title>
+<meta name="description" content="Nullecho is a free, open-source extension that blocks trackers and collects nothing about you. See your own browser fingerprint and measure it yourself: everything on this page runs locally and is never sent anywhere.">
+<link rel="canonical" href="https://nullecho.org/">
+<link rel="icon" href="data:,">
 <style>
   :root{
     --bg:#0b0e13; --panel:#141922; --raise:#1b2230; --line:#242c3a;
-    --text:#e8edf5; --dim:#93a0b5; --faint:#66738a;
-    --accent:#5eead4; --accent2:#2dd4bf; --warn:#fbbf24; --bad:#f87171;
+    --text:#e8edf5; --dim:#93a0b5; --faint:#7d8a9f;
+    --accent:#5eead4; --accent2:#2dd4bf; --warn:#fbbf24; --bad:#f87171; --good:#3fb950; --on-accent:#04211c;
     --mono:ui-monospace,SFMono-Regular,Menlo,monospace;
     --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif;
     --serif:ui-serif,Georgia,serif;
   }
   @media (prefers-color-scheme: light){
     :root{--bg:#fbfcfd;--panel:#fff;--raise:#f1f5f9;--line:#e2e8f0;
-          --text:#0f172a;--dim:#475569;--faint:#94a3b8;--accent:#0d9488;--accent2:#0f766e;}
+          --text:#0f172a;--dim:#475569;--faint:#5b6878;--accent:#0f766e;--accent2:#0b5f58;
+          --warn:#92400e;--bad:#b91c1c;--good:#15803d;--on-accent:#fff;}
   }
   *{box-sizing:border-box}
   body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
@@ -37,9 +40,8 @@
   h2{font:600 24px/1.3 var(--serif);margin:0 0 6px}
   p{color:var(--dim);margin:0 0 14px}
 
-  button{background:var(--accent);color:#04211c;border:0;padding:13px 22px;border-radius:9px;
+  button{background:var(--accent);color:var(--on-accent);border:0;padding:13px 22px;border-radius:9px;
     font-weight:700;font-size:15px;cursor:pointer;font-family:inherit}
-  @media (prefers-color-scheme: light){button{color:#fff}}
   button:hover{background:var(--accent2)}
   button:disabled{opacity:.5;cursor:default}
   button.alt{background:var(--raise);color:var(--text);border:1px solid var(--line)}
@@ -56,7 +58,7 @@
   td.v{font-family:var(--mono);font-size:12.5px;color:var(--dim);word-break:break-word}
   .bits{display:inline-block;padding:1px 8px;border-radius:999px;font-size:11px;font-weight:700;
     background:rgba(248,81,73,.15);color:var(--bad)}
-  .bits.low{background:rgba(63,185,80,.15);color:#3fb950}
+  .bits.low{background:rgba(63,185,80,.15);color:var(--good)}
 
   .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:18px}
   .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}
@@ -67,6 +69,9 @@
   ul{color:var(--dim);padding-left:20px}
   li{margin-bottom:8px}
   a{color:var(--accent);text-underline-offset:3px}
+  .get{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0}
+  .get a{display:inline-block;background:var(--accent);color:var(--on-accent);font-weight:700;text-decoration:none;padding:12px 20px;border-radius:9px}
+  .get a:hover{background:var(--accent2)}
   footer{padding:36px 0 70px;font-size:13.5px;color:var(--faint);border-top:1px solid var(--line)}
   code{font-family:var(--mono);font-size:.9em;background:var(--raise);padding:1px 5px;border-radius:4px}
 </style>
@@ -75,8 +80,9 @@
 
 <div style="background:var(--raise);border-bottom:1px solid var(--line);padding:10px 0;font-size:13.5px;color:var(--dim);text-align:center">
   <div class="wrap">
-    <b style="color:var(--warn)">Early release (0.9.1).</b> Nullecho is now
-    <a href="https://chromewebstore.google.com/detail/nullecho/ngolhoibjdchbbidglcfpljnabjfkfbn">free on the Chrome Web Store</a>; Firefox and Safari are next. Testing
+    <b style="color:var(--warn)">Early release.</b> Nullecho is free on the
+    <a href="https://chromewebstore.google.com/detail/nullecho/ngolhoibjdchbbidglcfpljnabjfkfbn">Chrome Web Store</a> (0.9.1) and, for Safari on iPhone, iPad and Mac, on the
+    <a href="https://apps.apple.com/us/app/nullecho/id6829158994">App Store</a> (0.9.3). Firefox is next. Testing
     continues — if a site acts strange, turn Nullecho off for that site and tell us.
     <a href="https://github.com/ZJHeepfixer/nullecho#status">Status &amp; known limitations &rarr;</a>
   </div>
@@ -95,10 +101,13 @@
     anywhere — not to us, not to anyone. There is no analytics script on this page. You can read
     the source, or disconnect from the internet and it still works.
   </div>
-  <p style="margin:20px 0 0">
-    <a href="https://chromewebstore.google.com/detail/nullecho/ngolhoibjdchbbidglcfpljnabjfkfbn" style="display:inline-block;background:var(--accent);color:#04211c;font-weight:700;text-decoration:none;padding:12px 20px;border-radius:9px">Add Nullecho to Chrome — free</a>
-    <span style="margin-left:10px;font-size:14px;color:var(--dim)">No account. No ads. Open source. Tracking? <b style="color:var(--text)">nah.</b></span>
+  <p class="get">
+    <a href="https://chromewebstore.google.com/detail/nullecho/ngolhoibjdchbbidglcfpljnabjfkfbn">Add Nullecho to Chrome — free</a>
+    <a href="https://apps.apple.com/us/app/nullecho/id6829158994">Get it for Safari — free</a>
   </p>
+  <p style="margin:12px 0 0;font-size:14px">No account. No ads. Open source. Tracking? <b style="color:var(--text)">nah.</b></p>
+  <p style="margin:10px 0 0;font-size:14px">The Safari app (iPhone, iPad and Mac) blocks trackers and sends Global Privacy Control. It does
+    not change your device fingerprint; that part, described below, is the Chrome version.</p>
   <p style="margin:18px 0 0;font-size:14.5px;color:var(--dim)">
     Here for the algorithmic-pricing law research? <a href="/research/">For counsel and compliance teams &rarr;</a>
   </p>
@@ -179,7 +188,7 @@
 
 <footer><div class="wrap">
   No analytics on this page. No cookies set. Nothing measured here leaves your device.
-  <br>Early release (0.9.1) — see the repo for current status and known limitations.
+  <br>Early release (Chrome 0.9.1, Safari 0.9.3) — see the repo for current status and known limitations.
   <br><a href="/research/">Research for counsel and compliance teams</a> · <a href="/drop/">California data-broker deletion (DROP)</a> · <a href="/rights/">Your data rights</a> · <a href="/privacy/">Privacy</a>
 </div></footer>
 
