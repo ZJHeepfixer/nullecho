@@ -6,6 +6,7 @@
 <title>Algorithmic pricing disclosure law, read from the statutes — Nullecho Research</title>
 <meta name="description" content="Which states require a personalized-pricing disclosure, the exact words, what is in force, and what is not law. A working brief for counsel and compliance teams, with every claim tied to enacted text and a three-step check anyone can run.">
 <meta name="robots" content="index,follow">
+<link rel="canonical" href="https://nullecho.org/research/">
 <link rel="icon" href="data:,">
 <style>
   /* Light only, on purpose: this page is read like a document, by people who print things.
@@ -13,8 +14,8 @@
   :root{
     color-scheme: light;
     --bg:#f6f3ec; --panel:#fffdf8; --raise:#eeeae0; --line:#e0dbcf;
-    --text:#1b1f2a; --dim:#4a5261; --faint:#8a9099;
-    --accent:#0c7a72; --accent2:#095e58; --warn:#a86a10; --bad:#b3261e; --ok:#1a7f3c;
+    --text:#1b1f2a; --dim:#4a5261; --faint:#636b77;
+    --accent:#0a6b64; --accent2:#095e58; --warn:#7d4c06; --bad:#b3261e; --ok:#1a7f3c;
     --mono:ui-monospace,SFMono-Regular,Menlo,monospace;
     --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif;
     --serif:ui-serif,Georgia,"Times New Roman",serif;
@@ -55,7 +56,7 @@
   table{width:100%;border-collapse:collapse;font-size:14px;min-width:720px;table-layout:fixed}
   th,td{text-align:left;padding:10px 10px;border-bottom:1px solid var(--line);vertical-align:top}
   th{font-size:11px;text-transform:uppercase;letter-spacing:.5px;color:var(--faint);font-weight:650;white-space:nowrap}
-  col.c-state{width:17%} col.c-what{width:29%} col.c-when{width:12%} col.c-words{width:22%} col.c-enf{width:20%}
+  col.c-state{width:16%} col.c-what{width:33%} col.c-when{width:12%} col.c-words{width:20%} col.c-enf{width:19%}
   td.k{font-weight:600}
   td.k .small{font-weight:400;display:block;margin-top:2px}
   td .m{font-family:var(--mono);font-size:12px;color:var(--text)}
@@ -107,16 +108,16 @@
   <p class="lede">
     Which states require a personalized-pricing disclosure, <b>the exact words</b>, what is in force,
     and <b>what is not law</b>. Every claim below is tied to enacted text you can open yourself, and
-    one of them corrects an error that is circulating in client alerts and in the AI answers of the
-    major search engines.
+    one of them corrects an error found in at least one law-firm client alert and, when checked on
+    September 20, 2026, in the AI answers of the major search engines.
   </p>
-  <div class="stamp"><b>Verified against enacted and codified text as of September 20, 2026.</b>
+  <div class="stamp"><b>Verified against enacted and codified text as of December 29, 2026.</b>
     Written by the developer of a free, open-source browser extension, not by a law firm. Nothing here is legal advice; it tells you where the statutes are.</div>
 </div></header>
 
 <section><div class="wrap">
-  <h2>Two states require a sentence. Two more ban a practice.</h2>
-  <p>Commentary often describes three or four states as mandating an algorithmic-pricing disclosure. On the enacted text, two do, and their sentences differ. Two others chose a prohibition instead, with no wording at all.</p>
+  <h2>Two states require a sentence. Three restrict the pricing itself. Connecticut does both.</h2>
+  <p>Commentary often describes three or four states as mandating an algorithmic-pricing disclosure. On the enacted text, two do, and their sentences differ. Maryland and New Jersey chose a prohibition with no required sentence. Connecticut has both.</p>
   <div class="tbl"><table>
     <colgroup><col class="c-state"><col class="c-what"><col class="c-when"><col class="c-words"><col class="c-enf"></colgroup>
     <thead><tr><th>State</th><th>What it does</th><th>In force</th><th>Required words</th><th>Enforcement</th></tr></thead>
@@ -130,75 +131,83 @@
       </tr>
       <tr>
         <td class="k">Connecticut<span class="small">Public Act 26-130 § 11</span></td>
-        <td><span class="pill dis">Disclosure</span><br>Two earlier versions of this section were repealed before taking effect; summaries quoting a "price setting device" quote repealed text.</td>
+        <td><span class="pill dis">Disclosure</span> <span class="pill ban">Ban</span><br>Online, a price set this way must carry the sentence, unless it is a discount or the bona fide market price. Separately, retail sellers and third-party delivery services may not price this way, with listed exceptions. Summaries quoting a "price setting device" quote repealed text.</td>
         <td><b>July 1, 2027</b></td>
         <td><span class="m">THIS PRICE WAS INCREASED USING YOUR PERSONAL DATA</span><br><span class="small">or a "substantially similar" disclosure</span></td>
-        <td>No notice-and-cure structure.</td>
+        <td>Attorney General only, as an unfair or deceptive trade practice. No private action. No notice-and-cure step.</td>
       </tr>
       <tr>
         <td class="k">Maryland<span class="small">Ch. 154 of 2026 (HB 895), Com. Law § 13-321</span></td>
         <td><span class="pill ban">Ban</span><br>Large food retailers (15,000 sq ft and up) and third-party delivery services may not set a higher personalized price on sales-tax-exempt food. Nine carve-outs.</td>
-        <td><b>Oct 1, 2026</b></td>
-        <td><b>None.</b> Maryland prescribes no wording of any kind. The disclosure section in the introduced bill was struck before passage. <a href="#maryland">See below.</a></td>
+        <td>Since <b>Oct 1, 2026</b></td>
+        <td><b>None.</b> Maryland prescribes no wording of any kind. A disclosure section added in the House was struck in the Senate before passage. <a href="#maryland">See below.</a></td>
         <td>Consumer Protection Division of the AG's office, through the Consumer Protection Act. Private action expressly excluded.</td>
       </tr>
       <tr>
         <td class="k">New Jersey<span class="small">P.L. 2026, c. 55 (Fair Price Protection Act)</span></td>
-        <td><span class="pill ban">Ban</span><br>Personal data may not be used to set the price of groceries.</td>
-        <td><b>Aug 1, 2027</b></td>
+        <td><span class="pill ban">Ban</span><br>Personal data may not be used to set or vary the price of groceries, defined to include paper goods, household cleaning, health and beauty, and pet supplies. Cost differences and disclosed discounts are allowed on conditions. Also a one-year moratorium on new electronic shelf labels.</td>
+        <td><b>Aug 1, 2027</b><br><span class="small">shelf labels: Feb 1, 2027</span></td>
         <td><b>None.</b></td>
         <td>Consumer Fraud Act attaches; no express private right in the Act itself.</td>
       </tr>
     </tbody>
   </table></div>
-  <p class="small" style="margin-top:12px">New York's sentence survived a First Amendment challenge in the district court (<i>National Retail Federation v. James</i>, No. 1:25-cv-05500, S.D.N.Y., Oct. 8, 2025). The appeal, 2d Cir. No. 25-2818, is briefed and undecided.</p>
+  <p class="small" style="margin-top:12px">New York's sentence survived a First Amendment challenge in the district court (<i>National Retail Federation v. James</i>, No. 1:25-cv-05500, S.D.N.Y., Oct. 8, 2025). The appeal, 2d Cir. No. 25-2818, was argued on October 19, 2026; no decision had been found as of December 29, 2026. A bill that would have replaced New York's sentence with a ban (<a href="https://www.nysenate.gov/legislation/bills/2025/A9349/amendment/B">A.9349-B</a>) was vetoed on December 19, 2026, so the sentence stands.</p>
+  <p class="small">Local laws are outside this table. Three passed in 2026 restrict the pricing itself: <a href="https://code.dccouncil.gov/us/dc/council/laws/26-181">D.C. Law 26-181</a> (event tickets, applies from January 1, 2027), Seattle Ordinance 127515 (large grocers and delivery services, from September 1, 2027; read in legal commentary, not the ordinance itself) and New York City Local Law 176 (from December 12, 2027).</p>
+</div></section>
+
+<section id="corrections"><div class="wrap">
+  <div class="box warn" style="margin:0">
+    <h3>Corrected December 29, 2026</h3>
+    <p style="margin:0">Earlier versions of this page said Maryland's struck disclosure section was in the bill as introduced (the House added it), listed Connecticut as disclosure only (it also has a ban), said New York's Attorney General "concluded" that Instacart's disclosure failed (the letter raises concerns and asks for information), and presented Nieman Lab's reporting on publishers as this project's own observation. The Maryland check links had also stopped working after a change on the State's site.</p>
+  </div>
 </div></section>
 
 <section id="maryland"><div class="wrap">
   <h2>One widely repeated error, and how to check it in three clicks</h2>
-  <p>Maryland HB 895 as introduced carried a second section, Com. Law § 13-322, that would have required <b>every merchant</b> pricing on personal data to display <span class="m" style="font-family:var(--mono);font-size:13px;color:var(--text)">THIS PRICE WAS SET BY AN ALGORITHM OR BY USING YOUR PERSONAL DATA</span>. That section was struck by amendment before the bill passed. It is not law. At least one published law-firm alert describes it as enacted, and so do the AI-generated answers of the major search engines; most firm alerts got it right.</p>
+  <p>The House added a second section to Maryland HB 895, Com. Law § 13-322, that would have required <b>every merchant</b> pricing on personal data to display <span class="m" style="font-family:var(--mono);font-size:13px;color:var(--text)">THIS PRICE WAS SET BY AN ALGORITHM OR BY USING YOUR PERSONAL DATA</span>. The Senate struck it before final passage. It is not law. (<a href="https://mgaleg.maryland.gov/2026RS/bills/hb/hb0895f.pdf">Bill as introduced</a>, <a href="https://mgaleg.maryland.gov/2026RS/amds/bil_0005/HB0895_64342401.pdf">House amendment</a>, <a href="https://mgaleg.maryland.gov/2026RS/amds/bil_0005/HB0895_37302001.pdf">Senate amendment</a>.) At least one published law-firm alert describes it as enacted, and so did the AI-generated answers of the major search engines when checked on September 20, 2026; most firm alerts got it right.</p>
   <p>The error is easy to make. The chapter law prints the struck section in strikethrough, and text extraction from the PDF silently drops the strikethrough, so the deleted section reads like enacted text. The State's own codified-statute service settles it:</p>
   <div class="box">
-    <h3>Run the check yourself. In a browser, not a script: the service renders only with JavaScript.</h3>
+    <h3>Run the check yourself, in this order.</h3>
     <ol class="check">
       <li><span class="n">1</span><div>
-        <div class="u"><a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&amp;section=13-321&amp;enactments=true&amp;archived=false">mgaleg.maryland.gov/…/StatuteText?article=gcl&amp;section=13-321&amp;enactments=true</a></div>
+        <div class="u"><a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&amp;section=13-321&amp;enactments=false&amp;archived=false">mgaleg.maryland.gov/…/StatuteText?article=gcl&amp;section=13-321&amp;enactments=false</a></div>
         <div class="e">Expect the <b>full text of § 13-321</b>. This is the positive control. If it does not render, stop; the other two results mean nothing.</div>
       </div></li>
       <li><span class="n">2</span><div>
-        <div class="u"><a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&amp;section=13-322&amp;enactments=true&amp;archived=false">…StatuteText?article=gcl&amp;section=13-322&amp;enactments=true</a></div>
+        <div class="u"><a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&amp;section=13-322&amp;enactments=false&amp;archived=false">…StatuteText?article=gcl&amp;section=13-322&amp;enactments=false</a></div>
         <div class="e">Expect <b class="no">"File Not Found."</b> There is no § 13-322.</div>
       </div></li>
       <li><span class="n">3</span><div>
-        <div class="u"><a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&amp;section=13-408&amp;enactments=true&amp;archived=false">…StatuteText?article=gcl&amp;section=13-408&amp;enactments=true</a></div>
+        <div class="u"><a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&amp;section=13-408&amp;enactments=false&amp;archived=false">…StatuteText?article=gcl&amp;section=13-408&amp;enactments=false</a></div>
         <div class="e">Expect subsection (a) to name <b>"a violation of § 13-321 of this title"</b> and no § 13-322. The codified cross-references were amended for one new section, not two.</div>
       </div></li>
     </ol>
-    <p class="small" style="margin:6px 0 0">Under <code>curl</code> or any non-JavaScript fetch, every section returns "File not Found", including § 13-321. A check without the positive control proves nothing.</p>
+    <p class="small" style="margin:6px 0 0">Links checked December 29, 2026. The address must end in <code>enactments=false</code>; with <code>enactments=true</code> the State's site currently shows "File Not Found" for every section, including § 13-321. If you use a script, don't search the page source for "File not Found": that phrase sits in the code of every page, including the ones that work. A check without the positive control proves nothing.</p>
   </div>
   <p>Why it matters in practice: a merchant relying on a circulating summary may be building a disclosure for a Maryland section that does not exist while missing the New York section that does.</p>
 </div></section>
 
 <section><div class="wrap">
   <h2>Presence is not adequacy</h2>
-  <p>The New York Attorney General's letter to Maplebear Inc. (Instacart), dated January 8, 2026, addressed a page that <b>contained the exact statutory sentence</b> and concluded that the disclosure nonetheless failed to be clear and conspicuous, because of where and how it appeared. A compliance program that checks for the presence of a string is checking the wrong thing. The statute's standard is placement and prominence relative to the price.</p>
-  <p>The same letter is the reason a disclosure rendered as an image, placed inside a collapsed element, or split across markup so the sentence never appears as text should be treated as a risk, not as compliance.</p>
+  <p>The New York Attorney General's letter to Maplebear Inc. (Instacart), dated January 8, 2026, addressed a linked page that <b>contained the words of the statutory sentence</b>, in lower case at the end of a longer one. It said that form of disclosure "does not appear to comply" with the clear-and-conspicuous requirement, and that category and product pages had no disclosure at all. It is a request for information, not a ruling (<a href="https://ag.ny.gov/sites/default/files/letters/letter-to-instacart-on-pricing-practices-letters-2026.pdf">read the letter</a>). A compliance program that checks for the presence of a string is checking the wrong thing. The statute's standard is placement and prominence relative to the price.</p>
+  <p>An inference from that, not something the letter says: a disclosure rendered as an image, placed inside a collapsed element, or split across markup so the sentence never appears as text should be treated as a risk, not as compliance.</p>
 </div></section>
 
 <section><div class="wrap">
   <h2>The federal layer</h2>
-  <p>On August 19, 2026 the Federal Trade Commission published a Proposed Enforcement Policy Statement Regarding Personalized Pricing (File No. P034101; docket FTC-2026-1057). Its premise is that a consumer who cannot tell a price was set from their data cannot avoid it, and that concealment is what makes the practice unavoidable. The comment period closes September 25, 2026.</p>
+  <p>On August 19, 2026 the Federal Trade Commission published a Proposed Enforcement Policy Statement Regarding Personalized Pricing (File No. P034101; docket FTC-2026-1057). Its premise is that a consumer who cannot tell a price was set from their data cannot avoid it, and that concealment is what makes the practice unavoidable. The comment period closed on September 25, 2026. No final version had been found as of December 29, 2026.</p>
   <p>A comment on the Statement was filed from this project on September 20, 2026, making the points on this page: that two states, not three or four, mandate a sentence; that the sentences differ; and that the presence of a sentence should not be mistaken for an adequate disclosure. The Commission posted it on September 21: <a href="https://www.regulations.gov/comment/FTC-2026-1057-1137">Comment from Luker, Jason, FTC-2026-1057-1137</a>.</p>
 </div></section>
 
 <section><div class="wrap">
   <h2>What compliance looks like in the wild</h2>
-  <p>A sweep in August 2026 searched for real-world instances of New York's mandated sentence. It is observation with its coverage limits stated, not a statistical sample. Two findings hold up:</p>
+  <p>A sweep in August 2026 searched for real-world instances of New York's mandated sentence. It is not a statistical sample, and part of it rests on press reporting, marked below.</p>
   <ul>
-    <li><b>One category complies: digital-subscription publishers.</b> The Wall Street Journal, Wired, The New Yorker, the Albany Times Union and NJ.com carry the sentence on renewal pricing, sometimes with a "New York residents: please note…" preamble. Renewal and win-back pricing keyed to an account is textbook personalized algorithmic pricing, and these publishers chose to disclose rather than stop.</li>
-    <li><b>The disclosures live in renewal email, not on web pages.</b> That matters for anyone measuring compliance from outside, and for any compliance team whose own review looks only at the website.</li>
+    <li><b>News publishers are the one category documented as showing it.</b> Nieman Lab reported on July 22, 2026 that renewal notices from The Wall Street Journal, Wired, The New Yorker, the Albany Times Union and NJ.com carried the sentence or words close to it. That is their reporting, not a first-hand observation here.</li>
+    <li><b>The examples it describes were renewal emails and notices.</b> That matters for any compliance team whose own review looks only at the website.</li>
+    <li><b>No general-retail example was found.</b> Amazon, Walmart, Best Buy, Expedia and others blocked the checks, and logged-in New York checkouts could not be tested, so this is not evidence that they comply or that they don't.</li>
   </ul>
-  <p>General retail, in the same sweep, was close to zero.</p>
 </div></section>
 
 <section><div class="wrap">
@@ -233,7 +242,7 @@
 </div></section>
 
 <footer><div class="wrap">
-  Not legal advice. Statutory text verified as of September 20, 2026; effective dates and the appeal in <i>NRF v. James</i> may have moved since. Check the primary sources linked above before relying on anything here.
+  Not legal advice. Statutory text verified as of December 29, 2026; effective dates and the appeal in <i>NRF v. James</i> may have moved since. Check the primary sources linked above before relying on anything here.
   <br>No analytics on this page. No cookies set. <a href="/">Home</a> · <a href="/rights/">Your data rights</a> · <a href="/press/">Press</a> · <a href="/privacy/">Privacy</a> · <a href="https://github.com/ZJHeepfixer/nullecho">Source on GitHub</a>
 </div></footer>
 
